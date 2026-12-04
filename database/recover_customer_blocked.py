@@ -13,7 +13,7 @@ class RecoveryIneligible(RuntimeError):
     """The immutable evidence does not justify a new stitching attempt."""
 
 
-_BATCH_REF = re.compile(r'^\d{4}-\d{2}-\d{2}-\d{6}-(\d+)-[0-9a-f]{12}$')
+_BATCH_REF = re.compile(r'^\d{4}-\d{2}-\d{2}-\d{6}-([a-z0-9]+)-[0-9a-f]{12}$')
 _RETRYABLE_CAPTURE = frozenset({'CAPTURE_LOCK_CONTENDED', 'SOURCE_IDENTITY_CONFLICT'})
 
 

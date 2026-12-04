@@ -639,7 +639,7 @@ def _check_forward_source_route(
     if old_installed:
         raise RuntimeError('Customer 037 and forward source namespaces are mutually exclusive')
     # Same literal batch_ref shape as 026; no numeric coercion of its app part.
-    if re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{6}-([0-9]+)-[0-9a-f]{12}',
+    if re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{6}-([a-z0-9]+)-[0-9a-f]{12}',
                     batch_ref) is None:
         raise ValueError('Customer forward source batch_ref has no proven literal app')
     return True
